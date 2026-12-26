@@ -1,0 +1,6 @@
+{
+  "name": "APU DocDesk",
+  "description": "All File Reader & Editor — strictly offline tabbed PDF reader, markup and signing workspace, notes, checklists, photo editor, and voice memos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
